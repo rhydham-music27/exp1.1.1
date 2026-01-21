@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <form class="registration-form" action="#" method="POST">
+        <h1>Student Registration</h1>
+        <p class="subtitle">Join our academic program today</p>
+
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            pattern="[a-zA-Z\s]+"
+            title="Please enter only letters and spaces"
+            placeholder="e.g. Rhydham Mittal"
+          />
+          <span class="error-message">Name allows only letters and spaces</span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="e.g. rhydhammittal@gmail.com"
+          />
+          <span class="error-message">Please enter a valid email address</span>
+        </div>
+
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input
+            type="number"
+            id="age"
+            name="age"
+            required
+            min="18"
+            max="99"
+            placeholder="18-99"
+          />
+          <span class="error-message">Age must be between 18 and 99</span>
+        </div>
+
+        <button type="submit">Register Now</button>
+      </form>
+    </div>
+  </body>
+</html>
